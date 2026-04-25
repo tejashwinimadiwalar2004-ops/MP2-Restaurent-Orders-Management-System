@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Restaurant Orders</h2>
+
+<form id="form">
+    <input id="id" type="hidden">
+    <input id="name" placeholder="Name" required>
+    <input id="food" placeholder="Food" required>
+    <input id="qty" type="number" placeholder="Qty" required>
+
+    <select id="status">
+        <option value="PENDING">PENDING</option>
+        <option value="COMPLETED">COMPLETED</option>
+    </select>
+
+    <button type="submit">Place Order</button>
+</form>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Food</th>
+            <th>Qty</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="table"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
